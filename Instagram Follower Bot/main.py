@@ -7,7 +7,7 @@ from selenium.webdriver.common.by import By
 
 FOLLOW_ACCOUNT = "rordongamsay"
 USERNAME = "piyushgoel17@gmail.com"
-PASSWORD = "Z4EnCmYHiIgvqMG4"
+PASSWORD = "<PASSWORD>"
 BASE_URL = "https://app.100daysofpython.dev/services/share-a-naan"
 LOGIN_URL = f"{BASE_URL}/welcome"
 

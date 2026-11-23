@@ -8,7 +8,7 @@ import time
 
 TINDOG_URL = "https://app.100daysofpython.dev/services/tindog/u/-P6yHmU3AcCMwjvqGHnACbjcFzCabHpg"
 EMAIl = "xx@gmail.com"
-PASSWORD = "uuW6qH3JSz@SrCs"
+PASSWORD = "<PASSWORD>"
 
 chrome_options = webdriver.ChromeOptions()
 chrome_options.add_experimental_option('detach', True)
