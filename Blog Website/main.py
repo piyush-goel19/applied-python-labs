@@ -17,11 +17,11 @@ from urllib.parse import urlencode
 
 
 email = "piyush199438@gmail.com"
-password = "mygajppwuhxpysov"
+password = "<PASSWORD>"
 
 app = Flask(__name__)
 ckeditor = CKEditor(app)
-app.config['SECRET_KEY'] = '8BYkEfBA6O6donzWlSihBXox7C0sKR6b'
+app.config['SECRET_KEY'] = '<SECRET KEY>'
 bootstrap = Bootstrap5(app)
 app.config['SQLALCHEMY_DATABASE_URI'] = 'sqlite:///posts.db'
 
